@@ -1,0 +1,15 @@
+FULL,1,Mohammed Tanatawy,91,2,Marshal,1.5E10
+FULL,3,Anwar Elsadat,70,4,Actor,10000.0
+PART,4,El sisi,72,6,None,1.0
+FULL,5,Gamal Abdelnasser,60,5,PM,40000.0
+FULL,6,Mohammed Naggeb,91,1,CEO,100000.0
+FULL,7,Mohammed Morsi,80,3,ENG,1000.0
+FULL,8,Amr Farouk,190,5,A,500000.0
+FULL,9,Nada Hesham,21,1,B,10.0
+FULL,10,Farah Elsaid,21,2,A,1.0
+FULL,11,Farah Ahmed,21,1,A,0.0
+FULL,12,Nadaaaa,110,3,eng,1000000.0
+FULL,13,Hussni Mobarak,91,1,Air Force,5000000.0
+FULL,14,Omar Soliman,55,1,GIS,0.0
+FULL,15,Abdelhakem Amer,40,5,la,70.0
+FULL,16,gggg,21,1,gasa,12.0
