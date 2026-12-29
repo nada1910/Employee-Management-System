@@ -194,34 +194,4 @@ Helpers:  Validator, ValidationException, FileHandler, Theme, Refreshable
 
 ---
 
-## Test checklist
 
-| Area | Test | Expected |
-|------|------|----------|
-| Login | Empty fields | Warning |
-| Login | Wrong password | Error message, password cleared |
-| Login | Correct login | Happy monster, home screen opens |
-| Login | Logout, then open another screen | Login screen appears |
-| Add | Valid full-time / part-time employee | "Employee added successfully!" and it appears in the file |
-| Add | Name with numbers or commas | Error dialog |
-| Add | Age 20 or less, or letters in age | Error dialog |
-| Add | Negative bonus or hours | Error dialog |
-| Add | Switch type | Bonus and hours fields swap, rate label changes |
-| View | Open the screen | All employees listed with salaries |
-| View | Filter by department | Only that department's employees |
-| View | Select a row | Fields filled in (bonus or hours, by type) |
-| View | Save valid change / invalid name or age | Updated / error dialog |
-| View | Save or Delete with nothing selected | Warning message |
-| View | Delete and confirm / choose No | Deleted / kept |
-| Search | By ID with letters | Invalid input warning |
-| Search | ID that does not exist | "No matching employees found." |
-| Search | Department in different case (`it`) | IT employees listed |
-| Departments | Add "Operations", 22000, 85 | New department with the next ID; shows in Add Employee |
-| Departments | Add "it" (duplicate) | Error, nothing added |
-| Departments | Negative or non-numeric rate | Error, data unchanged |
-| Departments | Update IT's salary, then open View Employees | IT salaries recalculated |
-| Files | Delete `departments.txt`, restart | 5 default departments created |
-| Files | Duplicate IDs or bad lines in `employees.txt` | Lines skipped, `employees.bak` created |
-| Files | Close and reopen the app | All data still there |
-
----
